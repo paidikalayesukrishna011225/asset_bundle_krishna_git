@@ -1,5 +1,5 @@
 bundle:
-  name: asset_bundle_project
+  name: asset_bundle_krishna_databricks
 
 targets:
   dev:
@@ -14,7 +14,7 @@ resources:
       tasks:
         - task_key: main_task
           notebook_task:
-            notebook_path: /Repos/YESUKRISHNA/asset_bundle/notebooks/main
+            notebook_path: /Repos/paidikalayesukrishna011225/asset_bundle_krishna_git/notebooks/main
           job_cluster_key: job_cluster
       job_clusters:
         - job_cluster_key: job_cluster
