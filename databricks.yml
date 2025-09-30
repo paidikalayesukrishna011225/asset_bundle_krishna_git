@@ -1,0 +1,24 @@
+bundle:
+  name: asset_bundle_project
+
+targets:
+  dev:
+    workspace:
+      host: https://dbc-856d294b-1956.cloud.databricks.com
+    default: true
+
+resources:
+  jobs:
+    asset_bundle_job:
+      name: "Asset Bundle ETL Job"
+      tasks:
+        - task_key: main_task
+          notebook_task:
+            notebook_path: /Repos/YESUKRISHNA/asset_bundle/notebooks/main
+          job_cluster_key: job_cluster
+      job_clusters:
+        - job_cluster_key: job_cluster
+          new_cluster:
+            spark_version: 13.3.x-scala2.12
+            node_type_id: i3.xlarge
+            num_workers: 1
